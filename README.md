@@ -1,2 +1,2 @@
 # my_app
-this is my first git app repo
+this is my first git app repository
